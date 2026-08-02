@@ -1,0 +1,46 @@
+--
+&inputepw
+  prefix      = 'LiF'
+  outdir      = '../0-coarse-scf/'
+  dvscf_dir   = '../1-coarse-ph/save/'
+
+  elph        = .true.
+  epbread     = .false.
+  epbwrite    = .true.
+  epwwrite    = .true.
+  epwread     = .false.
+  lpolar      = .false.
+
+  wannierize      = .true.
+  nbndsub         = 4
+  dis_froz_min    = -5
+  dis_froz_max    = 5
+  dis_win_min     = -5
+  dis_win_max     = 20
+  num_iter        = 2000
+  proj(1)         = 'Li : s'
+  proj(2)         = 'F : p'
+
+  efermi_read = .true.
+  fermi_energy = 0.0
+
+  prtgkk      = .false.
+
+  nqf1        = 1
+  nqf2        = 1
+  nqf3        = 1
+  nkf1        = 1
+  nkf2        = 1
+  nkf3        = 1
+
+  nk1         = 2
+  nk2         = 2
+  nk3         = 2
+  nq1         = 2
+  nq2         = 2
+  nq3         = 2
+ /
+  3
+   0.000000000   0.000000000   0.000000000
+  -0.353553391  -0.353553391   0.353553391
+  -0.707106781   0.000000000   0.000000000

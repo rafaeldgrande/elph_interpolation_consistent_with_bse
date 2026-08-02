@@ -1,0 +1,9 @@
+&inputpp
+  outdir = '../0-coarse-scf/'
+  prefix = 'mos2'
+  seedname = 'mos2'
+  write_mmn = .true.
+  write_amn = .true.
+  write_unk = .true.
+  wvfn_formatted = .true.
+/

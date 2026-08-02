@@ -1,0 +1,5 @@
+&INPUT
+  fildyn = 'dyn'
+  flfrc = 'mos2_simple.fc'
+  zasr = 'simple'
+/

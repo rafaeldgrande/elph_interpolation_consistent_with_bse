@@ -1,0 +1,9 @@
+&inputpp
+  outdir = '../0-coarse-scf/'
+  prefix = 'LiF'
+  seedname = 'LiF'
+  write_mmn = .true.
+  write_amn = .true.
+  write_unk = .true.
+  wvfn_formatted = .true.
+/

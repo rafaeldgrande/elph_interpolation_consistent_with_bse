@@ -1,0 +1,10 @@
+# Real cluster data (large binaries: .chk, .epb1, WFN.h5, UNK*, ~3GB total) --
+# reproducible via the pipeline documented in README.md / examples/, not source.
+tests/data/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

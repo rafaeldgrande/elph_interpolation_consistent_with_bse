@@ -1,0 +1,15 @@
+phonon_calc coarse grid for EPW, no nosym
+&inputph
+    verbosity = 'high'
+    prefix = 'mos2'
+    outdir = '../0-coarse-scf/'
+    fildyn = 'dyn'
+    fildvscf = 'dvscf'
+    ldisp = .true.
+    nq1 = 2
+    nq2 = 2
+    nq3 = 1
+    tr2_ph = 1.0d-12
+    trans = .true.
+    epsil = .false.
+/

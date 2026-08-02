@@ -1,0 +1,50 @@
+num_wann = 4
+num_bands = 15
+
+begin projections
+Li: s
+F: p
+end projections
+
+dis_win_min = -5
+dis_win_max = 15.5
+dis_froz_min = -5
+dis_froz_max = 5
+dis_num_iter = 500
+num_iter = 2000
+
+begin unit_cell_cart
+ang
+-2.02948455  0.000000  2.02948455
+0.000000000  2.02948455 2.02948455
+-2.02948455 2.02948455 0.000000000
+end unit_cell_cart
+
+begin atoms_cart
+ang
+Li   0.000000000   0.000000000   0.000000000
+F   -2.02948455    2.02948455    2.02948455
+end atoms_cart
+
+mp_grid = 2 2 2
+
+begin kpoints
+0.0 0.0 0.0
+0.0 0.0 0.5
+0.0 0.5 0.0
+0.0 0.5 0.5
+0.5 0.0 0.0
+0.5 0.0 0.5
+0.5 0.5 0.0
+0.5 0.5 0.5
+end kpoints
+
+write_hr = .true.
+
+bands_plot = .true.
+begin kpoint_path
+G  0.0 0.0 0.0  X 0.5 0.0 0.0
+X  0.5 0.0 0.0  M 0.5 0.5 0.0
+M  0.5 0.5 0.0  G 0.0 0.0 0.0
+end kpoint_path
+bands_num_points = 20

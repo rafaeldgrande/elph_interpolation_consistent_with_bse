@@ -1,0 +1,55 @@
+--
+&INPUTEPW
+  prefix      = 'mos2'
+  outdir      = '../0-coarse-scf/'
+  dvscf_dir   = '../1-coarse-ph/save/'
+  amass(1)    = 95.950
+  amass(2)    = 32.060
+
+  iverbosity  = 1
+
+  elph        = .true.
+  epbread     = .false.
+  epbwrite    = .true.
+  epwwrite    = .true.
+  epwread     = .false.
+  etf_mem     = 1
+  lpolar      = .false.
+
+  wannierize  = .true.
+  nbndsub     = 15
+  bands_skipped = 'exclude_bands = 1-4,25'
+  num_iter    = 300
+  iprint      = 10
+
+  proj(1) = 'Mo:s'
+  proj(2) = 'Mo:p'
+  proj(3) = 'Mo:d'
+  proj(4) = 'S:p'
+
+  dis_win_min  = -10.0
+  dis_win_max  =  12.0
+  dis_froz_min = -5.0
+  dis_froz_max =  2.5
+
+  efermi_read = .true.
+  fermi_energy = 0.0
+
+  prtgkk      = .false.
+
+  nkf1 = 1
+  nkf2 = 1
+  nkf3 = 1
+  nqf1 = 1
+  nqf2 = 1
+  nqf3 = 1
+
+  nk1 = 6
+  nk2 = 6
+  nk3 = 1
+  nq1 = 2
+  nq2 = 2
+  nq3 = 1
+
+  degaussw    = 0.025
+/

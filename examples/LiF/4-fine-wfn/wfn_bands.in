@@ -1,0 +1,43 @@
+&CONTROL
+    prefix = 'LiF'
+    calculation = 'bands'
+    wf_collect = .true.
+    outdir = './'
+    wfcdir = './'
+    pseudo_dir = '../'
+/
+&SYSTEM
+    ibrav = 0
+    nat = 2
+    ntyp = 2
+    nbnd = 15
+    ecutwfc = 60
+    occupations = 'smearing'
+    smearing = 'gaussian'
+    degauss = 0.001
+/
+&ELECTRONS
+    diagonalization = 'david'
+    diago_david_ndim = 4
+    diago_full_acc = .true.
+/
+CELL_PARAMETERS angstrom
+-2.02948455  0.000000  2.02948455
+0.000000000  2.02948455 2.02948455
+-2.02948455 2.02948455 0.000000000
+ATOMIC_SPECIES
+ Li 6.941  Li.upf
+ F 18.9984 F.upf
+ATOMIC_POSITIONS angstrom
+Li   0.000000000   0.000000000   0.000000000
+F   -2.02948455    2.02948455    2.02948455
+K_POINTS crystal
+8
+0.0 0.0 0.0 1.0
+0.0 0.0 0.5 1.0
+0.0 0.5 0.0 1.0
+0.0 0.5 0.5 1.0
+0.5 0.0 0.0 1.0
+0.5 0.0 0.5 1.0
+0.5 0.5 0.0 1.0
+0.5 0.5 0.5 1.0
